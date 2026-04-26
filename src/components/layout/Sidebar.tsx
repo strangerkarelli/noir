@@ -2,6 +2,7 @@ import { NavLink } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { usePlayer } from '../../store/playerStore'
 import { useI18n } from '../../i18n'
+import appIcon from '../../assets/app-icon.png'
 
 /* ─── Icons — uniform 16, stroke 1.8 ─────────────────────────────── */
 const I = {
@@ -157,11 +158,18 @@ export function Sidebar() {
         className="flex items-center gap-3 px-6 h-14 shrink-0"
         style={{ WebkitAppRegion: 'drag' } as React.CSSProperties}
       >
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden>
-          <circle cx="12" cy="12" r="10" stroke="rgba(245,247,251,0.55)" strokeWidth="1.4" />
-          <circle cx="12" cy="12" r="5"  stroke="rgba(245,247,251,0.28)" strokeWidth="1" />
-          <circle cx="12" cy="12" r="1.6" fill="var(--accent-purple)" />
-        </svg>
+        <img
+          src={appIcon}
+          alt=""
+          aria-hidden
+          className="shrink-0"
+          style={{
+            width: 24,
+            height: 24,
+            objectFit: 'contain',
+            filter: 'drop-shadow(0 0 8px rgba(195,255,62,0.18))',
+          }}
+        />
         <span
           className="select-none"
           style={{

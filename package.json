@@ -48,6 +48,7 @@
       "package.json"
     ],
     "win": {
+      "artifactName": "noir-setup-${version}.${ext}",
       "target": [
         "nsis"
       ]

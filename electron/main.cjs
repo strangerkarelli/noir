@@ -6,6 +6,7 @@ const { importUrl, resolveStreamById, searchTracks, searchPlaylists, fetchPlayli
 const { exportPlaylist: exportSpotifyPlaylist } = require('./spotify-exporter.cjs')
 
 const isDev = process.env.NODE_ENV === 'development' || !app.isPackaged
+const appIcon = path.join(__dirname, '../build/icon.ico')
 autoUpdater.autoDownload = true
 autoUpdater.autoInstallOnAppQuit = true
 
@@ -99,6 +100,7 @@ function createWindow() {
     frame: false,
     titleBarStyle: 'hidden',
     backgroundColor: '#121212',
+    icon: appIcon,
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true,

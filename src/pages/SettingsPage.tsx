@@ -249,7 +249,7 @@ export function SettingsPage() {
               @Kihitou
             </a>
           </SettingRow>
-          <SettingRow label={t('settings.version')} description="nO!R 0.1.1">
+          <SettingRow label={t('settings.version')} description="nO!R 0.1.2">
             <span
               style={{
                 fontSize: 12,

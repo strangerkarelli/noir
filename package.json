@@ -1,6 +1,6 @@
 {
   "name": "noir",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Premium desktop music player",
   "main": "electron/main.cjs",
   "type": "module",
@@ -45,13 +45,19 @@
     "files": [
       "dist/**/*",
       "electron/**/*",
+      "build/**/*",
       "package.json"
     ],
     "win": {
+      "icon": "build/icon.ico",
       "artifactName": "noir-setup-${version}.${ext}",
       "target": [
         "nsis"
       ]
+    },
+    "nsis": {
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico"
     },
     "publish": [
       {

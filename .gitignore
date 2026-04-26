@@ -13,6 +13,7 @@ vite-dev*.err.log
 
 Screenshot_*.png
 photo_*.jpg
+ChatGPT Image*.png
 
 .DS_Store
 Thumbs.db
